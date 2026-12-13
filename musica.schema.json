@@ -1,0 +1,76 @@
+{
+  "type": "object",
+  "required": ["id", "obraId", "versao", "titulo", "artista", "publicado"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "obraId": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "versao": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "titulo": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "artista": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "compositores": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "letristas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "interpretes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "producao": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "autorCapa": {
+      "type": "string"
+    },
+    "albumId": {
+      "type": ["string", "null"]
+    },
+    "faixa": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "genero": {
+      "type": "string"
+    },
+    "dataCriacao": {
+      "type": ["string", "null"]
+    },
+    "dataLancamento": {
+      "type": ["string", "null"]
+    },
+    "publicado": {
+      "type": "boolean"
+    },
+    "destaque": {
+      "type": "boolean"
+    }
+  }
+}

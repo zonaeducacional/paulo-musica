@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Estúdio • Paulo Oliveira</title>
+  <style>
+    body {
+      margin: auto;
+      max-width: 680px;
+      padding: 32px;
+      background: #061124;
+      color: #f2f7ff;
+      font: 17px/1.55 system-ui;
+    }
+    label,
+    textarea,
+    input,
+    audio {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    input,
+    textarea,
+    button {
+      font: inherit;
+      border-radius: 10px;
+      border: 1px solid #49607b;
+      padding: 10px;
+      margin: 4px 0 14px;
+      background: #122439;
+      color: white;
+    }
+    button {
+      color: #28f2dc;
+      cursor: pointer;
+    }
+    img {
+      max-width: 220px;
+    }
+    output {
+      display: block;
+      color: #28f2dc;
+    }
+    input[type="checkbox"] {
+      width: auto;
+    }
+  </style>
+  <h1>Estúdio local</h1>
+  <p>Monte a pasta da gravação. Seus arquivos ficam neste navegador.</p>
+  <label>MP3<input type="file" id="mp3" accept=".mp3" /></label
+  ><audio controls></audio>
+  <label
+    >Capa (PNG, JPG, WebP ou GIF animado)<input
+      type="file"
+      id="cover"
+      accept=".png,.jpg,.webp,.gif" /></label
+  ><img alt="" />
+  <form></form>
+  <label
+    >Importar letra<input type="file" id="lyrics" accept=".txt,.lrc"
+  /></label>
+  <label>Letra, um verso por linha<textarea rows="7"></textarea></label>
+  <p>
+    Inicie o áudio e clique em Marcar. Use espaço fora dos campos para o próximo
+    verso.
+  </p>
+  <button id="mark">Marcar verso</button>
+  <button id="undo">Desfazer</button
+  ><output></output>
+  <button id="export">Validar e exportar ZIP</button>
+  <script type="module" src="./studio.js"></script>
+</html>

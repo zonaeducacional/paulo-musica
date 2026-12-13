@@ -1,0 +1,19 @@
+{
+  "id": "minha-musica",
+  "obraId": "OBRA-001",
+  "versao": "1.0.0",
+  "titulo": "Minha música",
+  "artista": "",
+  "compositores": [],
+  "letristas": [],
+  "interpretes": [],
+  "producao": [],
+  "autorCapa": "",
+  "albumId": null,
+  "faixa": 1,
+  "genero": "",
+  "dataCriacao": null,
+  "dataLancamento": null,
+  "publicado": false,
+  "destaque": false
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Paulo Oliveira</string>
+    <string name="title_activity_main">Paulo Oliveira</string>
+    <string name="package_name">br.app.vibelab.paulooliveira</string>
+    <string name="custom_url_scheme">br.app.vibelab.paulooliveira</string>
+</resources>
